@@ -6,7 +6,7 @@
 
 ## 📋 Project Overview
 
-This project provides **comprehensive testing and requirements management** for the DemoBlaze E-commerce Platform, demonstrating end-to-end software testing lifecycle management from requirements analysis to release reporting.
+This project provides **comprehensive testing and requirements management** for the DemoBlaze E-commerce Platform, demonstrating end-to-end software testing lifecycle management from requirements analysis to release reporting. This is the final project for Sprints x Microsoft Summer Camp Software Testing.
 
 ### 🎯 Key Objectives
 
